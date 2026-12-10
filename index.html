@@ -681,12 +681,13 @@
         mapImg.src = c.map;
         mapImg.alt = `${c.city} illustrated travel map`;
 
-        // Full-resolution original (PNG) lives in the public "98. Download" Drive folder.
+        // Cities published with a Drive original ("98. Download") link to the full-size PNG;
+        // the rest open the map image from this site.
         saveBtn.href = c.mapFull || c.map;
         dlBtn.href = c.mapDownload || c.map;
         dlBtn.textContent = c.mapSize
           ? `Download original PNG · ${c.mapSize}`
-          : 'Download original PNG';
+          : 'Save full map image';
       }
 
       document.getElementById('mReels').innerHTML = c.reels.map((r, i) => `
